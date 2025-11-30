@@ -46,6 +46,7 @@ export default function Home() {
             <Link href="#home" className="text-xl font-bold text-zinc-900 dark:text-white hover:opacity-80 transition-opacity">
               Rodas Asmare Ayalew
             </Link>
+            
             <div className="hidden md:flex items-center space-x-8">
               {navLinks.map((link) => (
                 <Link
